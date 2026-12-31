@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+
+# JetBrains IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Obsidian (локальные настройки и корзина)
+.obsidian/
+.trash/
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Временные файлы и логи
+*.log
+*.tmp
+*.swp
+*~
